@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="description" content="AARYAN AI personal creator dashboard">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<title>AARYAN AI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><div class="logo">A</div><div><h1>AARYAN AI</h1><small>PERSONAL CREATOR STUDIO</small></div></div><button id="menu" class="iconbtn" aria-label="Settings">⋮</button></header>
+<main>
+<section id="home" class="screen">
+  <div class="welcome"><p class="eyebrow">YOUR WORKSPACE</p><h2>Welcome back 👋</h2><p>आज क्या मैनेज करना चाहते हो?</p></div>
+  <div class="cards">
+    <button class="card" data-open="youtube"><span class="emoji">▶️</span><h3>YouTube Channel</h3><p>Videos · Shorts · Analytics</p><b>OPEN MANAGER →</b></button>
+    <button class="card" data-open="instagram"><span class="emoji">📸</span><h3>Instagram Channel</h3><p>Reels · Posts · Insights</p><b>OPEN MANAGER →</b></button>
+    <button class="card wide" data-open="assistant"><span class="emoji">🧠</span><h3>AARYAN AI Assistant</h3><p>AI से बात करो और अपने चैनल की planning करो।</p><b>START CHAT →</b></button>
+  </div>
+  <div class="status"><span class="dot"></span><div><strong>Workspace ready</strong><small>अकाउंट अभी कनेक्ट नहीं हैं</small></div></div>
+</section>
+<section id="youtube" class="screen" hidden>
+  <button class="back">← Home</button><p class="eyebrow">CHANNEL WORKSPACE</p><h2>▶️ YouTube Manager</h2>
+  <div class="panel"><h3>Daily upload target</h3><label for="dailyCount">एक दिन में कितने वीडियो डालने हैं?</label><div class="row"><input id="dailyCount" type="number" min="1" max="20" value="2"><button id="saveTarget" class="primary">Save</button></div><p id="targetNote" class="hint">यह लक्ष्य इसी डिवाइस पर सेव होगा।</p></div>
+  <div class="panel"><h3>Video workflow</h3><ol><li>अनुमति वाले वीडियो / अपने footage की research</li><li>Shorts editing और thumbnail</li><li>तुम्हारी final approval</li><li>कनेक्शन सेट होने पर upload scheduling</li></ol></div>
+  <div class="panel"><h3>Channel connection</h3><p class="hint">अभी YouTube account connected नहीं है। असली upload और analytics के लिए official YouTube API और Google sign-in setup करना होगा।</p><button class="secondary" disabled>Connect YouTube — setup required</button></div>
+</section>
+<section id="instagram" class="screen" hidden>
+  <button class="back">← Home</button><p class="eyebrow">SOCIAL WORKSPACE</p><h2>📸 Instagram Manager</h2>
+  <div class="panel"><h3>Content tools</h3><ul><li>Reels planning</li><li>Captions और hashtags</li><li>Post scheduling</li><li>Performance insights</li></ul></div>
+  <div class="panel"><h3>Account connection</h3><p class="hint">अभी Instagram connected नहीं है। Publishing के लिए eligible professional account और official Meta permissions की जरूरत होगी।</p><button class="secondary" disabled>Connect Instagram — setup required</button></div>
+</section>
+<section id="assistant" class="screen" hidden>
+  <button class="back">← Home</button><p class="eyebrow">YOUR AI COMPANION</p><h2>🧠 AARYAN AI Assistant</h2>
+  <div class="chatbox"><div id="messages" class="messages"><div class="bubble bot">नमस्ते! मैं AARYAN AI का शुरुआती assistant prototype हूँ। AI service और channel data जोड़ने के बाद मैं तुम्हारे असली analytics पर जवाब दे पाऊँगा।</div></div><form id="chatForm" class="chatform"><input id="chatInput" placeholder="अपना सवाल लिखो..." autocomplete="off" required><button class="primary">Send</button></form></div>
+  <p class="hint">अभी chat interface prototype है; यह live AI model से जुड़ा नहीं है।</p>
+</section>
+<section id="settings" class="screen" hidden>
+  <button class="back">← Home</button><p class="eyebrow">PREFERENCES</p><h2>⚙️ Settings</h2>
+  <div class="panel settingrow"><div><h3>Dark mode</h3><p class="hint">ऐप की थीम बदलें</p></div><button id="themeToggle" class="secondary">🌙 Toggle</button></div>
+  <div class="panel"><h3>About AARYAN AI</h3><p class="hint">Personal Creator Studio · Prototype 1.0</p><p class="hint">यह ऐप अभी local prototype है। किसी social account पर अपने-आप upload नहीं करता।</p></div>
+</section>
+</main>
+<footer>Made for your creator workflow · AARYAN AI</footer>
+<script src="app.js"></script>
+</body></html>
